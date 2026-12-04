@@ -1,0 +1,56 @@
+/* HERO BACKGROUND IMAGE */
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    overflow: hidden;
+
+    background-image:
+        linear-gradient(rgba(20, 16, 13, 0.744),
+            rgba(20, 16, 13, 0.716)),
+        url("../../public/images/hotelfront.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+}
+
+/* Hide decorative skyline */
+
+.hero-skyline {
+    display: none;
+}
+
+/* Hero Content */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* Bottom Content */
+
+.hero-bottom {
+    position: absolute;
+    bottom: 35px;
+    left: 8%;
+    right: 8%;
+    z-index: 2;
+}
+
+/* Text Visibility */
+
+.hero .eyebrow,
+.hero h1,
+.hero .hero-copy,
+.hero-bottom {
+    color: #fff;
+}
+
+.hero h1 em {
+    color: #d4b17a;
+}
