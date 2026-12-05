@@ -38,11 +38,12 @@ function Footer({ navigate }) {
                         <p className="eyebrow">Contact</p>
 
                         <a href="tel:+911145678900">
-                            <Phone size={14} /> +91 11 4567 8900
+                            <Phone size={14} /> +91 7524877768
+                            <Phone size={14} /> 0522 3129376
                         </a>
 
                         <a href="mailto:stay@grandmeridian.com">
-                            <Mail size={14} /> stay@grandmeridian.com
+                            <Mail size={14} /> info@urbanheightshotel.com
                         </a>
 
                         <a
@@ -53,7 +54,7 @@ function Footer({ navigate }) {
                             <Instagram size={14} /> @grandmeridian
                         </a>
                         <a href="">
-                          <MapPinned size={14}/>  E-2/23 Sector H LDA Colony Kanpur Near <br />Ashiyana Road Lucknow
+                          <MapPinned size={14}/>  E-2/23 Sector H LDA Colony Kanpur Road Lucknow <br /> Near by Ashiyana 226012
                         </a>
                     </div>
 
