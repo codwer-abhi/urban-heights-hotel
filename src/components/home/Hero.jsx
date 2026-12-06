@@ -82,7 +82,7 @@ function Hero({ navigate }) {
                     Scroll to explore
                 </span>
 
-                <span>NEW DELHI · INDIA</span>
+                <span>Urban Heights Hotel Lucknow</span>
 
             </div>
 
