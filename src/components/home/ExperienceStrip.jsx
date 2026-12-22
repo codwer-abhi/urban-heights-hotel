@@ -1,6 +1,10 @@
 
 import { ArrowRight } from 'lucide-react';
+<<<<<<< HEAD
 import img from  "../../public/web/reception.jpg"
+=======
+import img from  "../../public/images/reception.JPG"
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
 function ExperienceStrip({ navigate }) {
     return (
         <section className="experience-strip section-pad">

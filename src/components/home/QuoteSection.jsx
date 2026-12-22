@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { bedroom, lobby, suite, room, entrance, mobilePhoto } from './photoSources';
 import { useCarousel } from '../common/useCarousel';
 
@@ -35,6 +36,33 @@ function QuoteSection() {
                 </div>
                 {playback}
             </div>
+=======
+
+function QuoteSection() {
+    return (
+        <section className="quote-section section-pad">
+
+            <div className="quote-mark">
+                “
+            </div>
+
+            <blockquote className="reveal">
+                The kind of place that makes a city feel like home.
+            </blockquote>
+
+            <div className="quote-line">
+
+                <span />
+
+                <p>
+                    — Condé Nast Traveller
+                </p>
+
+                <span />
+
+            </div>
+
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
         </section>
     );
 }

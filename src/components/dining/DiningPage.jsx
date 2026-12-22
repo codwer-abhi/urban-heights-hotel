@@ -5,19 +5,30 @@ import "./Dining.css";
 import { diningExperiences } from "../../data/hotelData";
 
 const DiningPage = ({ navigate }) => {
+<<<<<<< HEAD
     const venues = diningExperiences.filter(item => item.name && item.image);
+=======
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
     return (
         <main className="dining-page">
 
             <PageIntro
                 eyebrow="CULINARY EXPERIENCES"
                 title="A Taste of Something Special"
+<<<<<<< HEAD
                 description="Discover thoughtfully prepared cuisine, warm hospitality, and memorable dining experiences at Urban Heights."
+=======
+                description="Discover thoughtfully prepared cuisine, warm hospitality, and memorable dining experiences at The Grand Meridian."
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
             />
 
             <section className="dining-experiences">
                 <div className="dining-section-heading">
+<<<<<<< HEAD
                     <span>AT URBAN HEIGHTS</span>
+=======
+                    <span>OUR RESTAURANTS</span>
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
                     <h2>Discover Our Dining</h2>
                     <p>
                         Every meal is an opportunity to slow down, connect,
@@ -26,7 +37,11 @@ const DiningPage = ({ navigate }) => {
                 </div>
 
                 <div className="dining-card-list">
+<<<<<<< HEAD
                     {venues.map((dining, index) => (
+=======
+                    {diningExperiences.map((dining, index) => (
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
                         <DiningCard
                             key={dining.id || dining.name}
                             dining={dining}
@@ -34,6 +49,7 @@ const DiningPage = ({ navigate }) => {
                             navigate={navigate}
                         />
                     ))}
+<<<<<<< HEAD
                     {!venues.length && (
                         <div className="dining-enquiry">
                             <h2>Dining enquiries</h2>
@@ -44,6 +60,8 @@ const DiningPage = ({ navigate }) => {
                             </button>
                         </div>
                     )}
+=======
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
                 </div>
             </section>
 

@@ -1,5 +1,9 @@
 
+<<<<<<< HEAD
 import { ArrowRight, Coffee, Wifi, Shield } from 'lucide-react';
+=======
+import { ArrowRight } from 'lucide-react';
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
 
 function RoomCard({ room, index, navigate }) {
     return (
@@ -13,13 +17,20 @@ function RoomCard({ room, index, navigate }) {
                 aria-label={`View ${room.name}`}
             >
                 <img
+<<<<<<< HEAD
                     src={room.image} loading="lazy"
+=======
+                    src={room.image}
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
                     alt={room.name}
                     className="room-image"
                 />
 
 
+<<<<<<< HEAD
                 <span className="photo-note">{index === 0 ? 'Your private retreat' : 'Space to unwind'}</span>
+=======
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
                 <span className="visual-arrow">
                     <ArrowRight
                         size={17}
@@ -35,12 +46,15 @@ function RoomCard({ room, index, navigate }) {
 
                 <p>{room.short}</p>
 
+<<<<<<< HEAD
                 <div className="room-facts">
                     <span><Coffee size={16} />{room.amenities[3]}</span>
                     <span><Shield size={16} />{room.amenities[4]}</span>
                     <span><Wifi size={16} />{room.amenities[0]}</span>
                 </div>
 
+=======
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
                 <div className="card-bottom">
                     <span>
                         From <strong>{room.rate}</strong> / night
@@ -50,9 +64,12 @@ function RoomCard({ room, index, navigate }) {
                         View details <ArrowRight size={15} />
                     </button>
                 </div>
+<<<<<<< HEAD
                 <button className="button button--red" onClick={() => navigate('/book')}>
                     Book your stay <ArrowRight size={16} />
                 </button>
+=======
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
             </div>
         </article>
     );

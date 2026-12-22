@@ -11,6 +11,7 @@ import {
     Sparkles,
     CalendarDays,
     Wifi,
+<<<<<<< HEAD
     Images,
 } from 'lucide-react';
 
@@ -18,6 +19,14 @@ import GuestExperiences from '../home/GuestExperiences';
 import RoomHero from './RoomHero';
 import './RoomDetail.css';
 import RoomLightbox from './RoomLightbox';
+=======
+    X,
+    ChevronLeft,
+    ChevronRight,
+    Images,
+} from 'lucide-react';
+
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
 import { rooms } from '../../data/hotelData';
 
 function RoomPage({ navigate, roomId }) {
@@ -63,16 +72,113 @@ function RoomPage({ navigate, roomId }) {
     const totalPrice = calculatePrice();
     const extraGuests = Math.max(0, guests - 2);
 
+<<<<<<< HEAD
     return (
         <div className="room-detail">
             <RoomHero key={room.id} room={room} gallery={gallery} suspended={selectedImage !== null}
                 navigate={navigate} openPhoto={setSelectedImage} />
+=======
+    // Gallery navigation
+    const showPreviousImage = () => {
+        setSelectedImage((current) =>
+            current === 0
+                ? gallery.length - 1
+                : current - 1
+        );
+    };
+
+    const showNextImage = () => {
+        setSelectedImage((current) =>
+            current === gallery.length - 1
+                ? 0
+                : current + 1
+        );
+    };
+
+    // Keyboard controls and body scroll lock
+    useEffect(() => {
+        if (selectedImage === null) return;
+
+        const handleKeyDown = (event) => {
+            if (event.key === 'Escape') {
+                setSelectedImage(null);
+            }
+
+            if (event.key === 'ArrowLeft') {
+                showPreviousImage();
+            }
+
+            if (event.key === 'ArrowRight') {
+                showNextImage();
+            }
+        };
+
+        document.addEventListener('keydown', handleKeyDown);
+        document.body.style.overflow = 'hidden';
+
+        return () => {
+            document.removeEventListener('keydown', handleKeyDown);
+            document.body.style.overflow = '';
+        };
+    }, [selectedImage, gallery.length]);
+
+    return (
+        <>
+
+            {/* ROOM HERO SECTION */}
+
+            <section
+                className={`room-detail-hero ${room.scene}`}
+                style={{
+                    backgroundImage: `
+                        linear-gradient(
+                            rgba(20, 17, 14, 0.45),
+                            rgba(20, 17, 14, 0.65)
+                        ),
+                        url("${room.image}")
+                    `,
+                }}
+            >
+
+                <div className="room-detail-overlay">
+
+                    <button
+                        className="back-link"
+                        onClick={() => navigate('/rooms')}
+                    >
+                        ← All accommodations
+                    </button>
+
+                    <p className="eyebrow">
+                        {room.meta}
+                    </p>
+
+                    <h1>
+                        {room.name}
+                        <br />
+                        <em>in its finest light.</em>
+                    </h1>
+
+                    <p className="room-hero-caption">
+                        Thoughtfully designed spaces.
+                        Exceptional hospitality.
+                    </p>
+
+                </div>
+
+            </section>
+
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
 
             {/* ROOM DETAILS SECTION */}
 
             <section className="detail-layout section-pad">
 
+<<<<<<< HEAD
                 <div className="detail-lead reveal">
+=======
+                <div className="detail-lead">
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
 
                     <p className="eyebrow">
                         A room to call yours
@@ -119,7 +225,11 @@ function RoomPage({ navigate, roomId }) {
 
                 {/* FEATURES PANEL */}
 
+<<<<<<< HEAD
                 <div className="detail-panel reveal">
+=======
+                <div className="detail-panel">
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
 
                     <p>
                         Everything has been considered for an
@@ -156,7 +266,11 @@ function RoomPage({ navigate, roomId }) {
 
             <section className="room-highlights section-pad">
 
+<<<<<<< HEAD
                 <div className="room-section-heading reveal">
+=======
+                <div className="room-section-heading">
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
 
                     <p className="eyebrow">
                         The experience
@@ -191,7 +305,11 @@ function RoomPage({ navigate, roomId }) {
 
             <section className="room-gallery section-pad">
 
+<<<<<<< HEAD
                 <div className="room-gallery-heading reveal">
+=======
+                <div className="room-gallery-heading">
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
 
                     <div>
                         <p className="eyebrow">
@@ -213,7 +331,11 @@ function RoomPage({ navigate, roomId }) {
                 </div>
 
 
+<<<<<<< HEAD
                 <div className="room-gallery-grid" data-count={gallery.length}>
+=======
+                <div className="room-gallery-grid">
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
 
                     {gallery.map((image, index) => (
 
@@ -252,6 +374,7 @@ function RoomPage({ navigate, roomId }) {
 
             {selectedImage !== null && (
 
+<<<<<<< HEAD
                 <RoomLightbox
                     gallery={gallery}
                     name={room.name}
@@ -265,6 +388,84 @@ function RoomPage({ navigate, roomId }) {
             <section id="room-rates" className="room-pricing-section section-pad">
 
                 <div className="room-pricing-heading reveal">
+=======
+                <div
+                    className="gallery-lightbox"
+                    onClick={() => setSelectedImage(null)}
+                    role="dialog"
+                    aria-modal="true"
+                    aria-label="Room image gallery"
+                >
+
+                    <button
+                        type="button"
+                        className="lightbox-close"
+                        onClick={() => setSelectedImage(null)}
+                        aria-label="Close gallery"
+                    >
+                        <X size={26} />
+                    </button>
+
+
+                    <button
+                        type="button"
+                        className="lightbox-arrow lightbox-prev"
+                        onClick={(event) => {
+                            event.stopPropagation();
+                            showPreviousImage();
+                        }}
+                        aria-label="Previous image"
+                    >
+                        <ChevronLeft size={30} />
+                    </button>
+
+
+                    <div
+                        className="lightbox-content"
+                        onClick={(event) => event.stopPropagation()}
+                    >
+
+                        <img
+                            src={gallery[selectedImage]}
+                            alt={`${room.name} - View ${selectedImage + 1}`}
+                        />
+
+                        <div className="lightbox-caption">
+
+                            <span>{room.name}</span>
+
+                            <span>
+                                {selectedImage + 1} / {gallery.length}
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        className="lightbox-arrow lightbox-next"
+                        onClick={(event) => {
+                            event.stopPropagation();
+                            showNextImage();
+                        }}
+                        aria-label="Next image"
+                    >
+                        <ChevronRight size={30} />
+                    </button>
+
+                </div>
+
+            )}
+
+
+            {/* PRICING SECTION */}
+
+            <section className="room-pricing-section section-pad">
+
+                <div className="room-pricing-heading">
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
 
                     <p className="eyebrow">
                         Your stay, your way
@@ -430,7 +631,11 @@ function RoomPage({ navigate, roomId }) {
 
             <section className="room-amenities section-pad">
 
+<<<<<<< HEAD
                 <div className="room-section-heading reveal">
+=======
+                <div className="room-section-heading">
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
 
                     <p className="eyebrow">
                         Designed around you
@@ -474,7 +679,11 @@ function RoomPage({ navigate, roomId }) {
 
             <section className="room-additional-info section-pad">
 
+<<<<<<< HEAD
                 <div className="additional-info-content reveal">
+=======
+                <div className="additional-info-content">
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
 
                     <p className="eyebrow">
                         Made for your comfort
@@ -509,11 +718,19 @@ function RoomPage({ navigate, roomId }) {
             </section>
 
 
+<<<<<<< HEAD
             <GuestExperiences demo roomImage={room.image} />
 
             <section className="room-note section-pad section-dark">
 
                 <div className="room-note-inner reveal">
+=======
+            {/* ROOM NOTE SECTION */}
+
+            <section className="room-note section-pad section-dark">
+
+                <div className="room-note-inner">
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
 
                     <p className="eyebrow">
                         A little extra
@@ -542,7 +759,11 @@ function RoomPage({ navigate, roomId }) {
 
             </section>
 
+<<<<<<< HEAD
         </div>
+=======
+        </>
+>>>>>>> c93df29ea9e7a668be080690cde377753713c322
     );
 }
 
