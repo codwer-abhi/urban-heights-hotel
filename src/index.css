@@ -515,46 +515,6 @@ h1 em, h2 em { font-style: italic; }
     transform: rotate(90deg);
 }
 
-<<<<<<< HEAD
-=======
-/* Navigation Arrows */
-
-.lightbox-arrow {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-
-    width: 48px;
-    height: 48px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    border: 1px solid rgba(255,255,255,0.4);
-    border-radius: 50%;
-
-    background: transparent;
-    color: #fff;
-    cursor: pointer;
-
-    transition: all 0.3s ease;
-}
-
-.lightbox-arrow:hover {
-    background: #a8895e;
-    border-color: #a8895e;
-}
-
-.lightbox-prev {
-    left: 25px;
-}
-
-.lightbox-next {
-    right: 25px;
-}
-
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
 /* ================================
    RESPONSIVE
 ================================ */
@@ -582,22 +542,6 @@ h1 em, h2 em { font-style: italic; }
         padding: 60px 15px;
     }
 
-<<<<<<< HEAD
-=======
-    .lightbox-prev {
-        left: 10px;
-    }
-
-    .lightbox-next {
-        right: 10px;
-    }
-
-    .lightbox-arrow {
-        width: 38px;
-        height: 38px;
-    }
-
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
     .lightbox-content {
         max-height: 75vh;
     }
