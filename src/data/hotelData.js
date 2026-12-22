@@ -1,18 +1,9 @@
-<<<<<<< HEAD
 import deluxe from "../public/web/delux.jpg"
 import executive from "../public/web/exicutive.jpg"
 import windowBedroom from "../public/web/bedroom.jpg"
 import blueBedroom from "../public/web/bedimg.jpg"
 import hall from "../public/web/hall.jpg"
 import washroom from "../public/web/washroom.jpg"
-=======
-import img from "../public/images/delux.JPG"
-import img1 from "../public/images/exicutive.JPG"
-import img2 from "../public/images/bedroom.JPG"
-import img3 from "../public/images/bedimg.JPG"
-import img4 from "../public/images/hall.JPG"
-import img5 from "../public/images/washroom.JPG"
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
 export const rooms = [
     {
         id: 'deluxe',
@@ -24,11 +15,7 @@ export const rooms = [
 
         meta: '48 m² · 2 guests · King bed',
         
-<<<<<<< HEAD
         image: deluxe,
-=======
-        image: img,
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
 
         rate: '₹2,000',
 
@@ -64,18 +51,7 @@ export const rooms = [
             'In-room safe',
             'Work desk',
         ],
-<<<<<<< HEAD
         gallery: [deluxe, blueBedroom],
-=======
-  gallery: [
-        img,
-        img1,
-        img2,
-        img3,
-        img4,
-        
-    ],
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
         size: '48 m²',
         occupancy: 'Up to 3 guests',
         bedType: 'King Size Bed',
@@ -95,11 +71,7 @@ export const rooms = [
 
         meta: '76 m² · 3 guests · King bed',
        
-<<<<<<< HEAD
         image: executive,
-=======
-        image: img1,
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
 
         rate: '₹2,500',
 
@@ -137,18 +109,7 @@ export const rooms = [
             'Luxury toiletries',
             'Laundry service',
         ],
-<<<<<<< HEAD
         gallery: [executive, windowBedroom, washroom, hall],
-=======
- gallery: [
-        img,
-        img1,
-        img2,
-        img3,
-        img4,
-        img5
-    ],
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
         size: '76 m²',
         occupancy: 'Up to 4 guests',
         bedType: 'King Size Bed',

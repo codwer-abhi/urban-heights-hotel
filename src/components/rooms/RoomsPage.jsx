@@ -1,7 +1,4 @@
-<<<<<<< HEAD
 import bedroom from '../../public/web/bedroom.jpg';
-=======
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
 
 import PageIntro from '../common/PageIntro';
 
@@ -22,12 +19,8 @@ function RoomsPage({ navigate }) {
                 </>
             }
             intro="Every room is a composition of warm materials, quiet light and views that remind you where you are."
-<<<<<<< HEAD
             backgroundImage={bedroom}
             caption="Designed for comfort"
-=======
-            scene="scene--rooms"
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
         >
 
             {/* Available Rooms */}

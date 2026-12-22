@@ -17,11 +17,6 @@ import BookingPage from './components/booking/BookingPage';
 function App() {
   const [path, setPath] = useState(window.location.pathname);
   const [menuOpen, setMenuOpen] = useState(false);
-<<<<<<< HEAD
-
-=======
-  const [cursor, setCursor] = useState({ x: -100, y: -100 });
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
   const [bookingComplete, setBookingComplete] = useState(false);
 
   // Browser navigation
@@ -30,27 +25,11 @@ function App() {
       setPath(window.location.pathname);
     };
 
-<<<<<<< HEAD
     window.addEventListener('popstate', handlePopState);
 
     return () => {
       window.removeEventListener('popstate', handlePopState);
 
-=======
-    const handlePointerMove = (event) => {
-      setCursor({
-        x: event.clientX,
-        y: event.clientY,
-      });
-    };
-
-    window.addEventListener('popstate', handlePopState);
-    window.addEventListener('pointermove', handlePointerMove);
-
-    return () => {
-      window.removeEventListener('popstate', handlePopState);
-      window.removeEventListener('pointermove', handlePointerMove);
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
     };
   }, []);
 
@@ -61,11 +40,7 @@ function App() {
 
     window.scrollTo({
       top: 0,
-<<<<<<< HEAD
       behavior: 'instant',
-=======
-      behavior: 'smooth',
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
     });
 
     const revealItems = document.querySelectorAll('.reveal');
@@ -78,11 +53,7 @@ function App() {
           }
         });
       },
-<<<<<<< HEAD
       { threshold: 0.01 }
-=======
-      { threshold: 0.12 }
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
     );
 
     revealItems.forEach((item) => observer.observe(item));
@@ -139,16 +110,6 @@ function App() {
   return (
     <div className="app-shell">
 
-<<<<<<< HEAD
-=======
-      <div
-        className="cursor-glow"
-        style={{
-          transform: `translate3d(${cursor.x}px, ${cursor.y}px, 0)`,
-        }}
-      />
-
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
       <Header
         navigate={navigate}
         menuOpen={menuOpen}

@@ -3,11 +3,7 @@ import { ArrowRight } from 'lucide-react';
 
 function Intro({ navigate }) {
     return (
-<<<<<<< HEAD
         <section id="arrival" className="intro section-pad">
-=======
-        <section className="intro section-pad">
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
 
             <div className="section-kicker reveal">
                 <span>01</span>
@@ -34,11 +30,7 @@ function Intro({ navigate }) {
 
                     <p>
                         From the first pour of chai to the last
-<<<<<<< HEAD
                         light over the skyline, Urban Heights
-=======
-                        light over the skyline, Grand Meridian
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                         is shaped around the moments that make
                         a journey yours.
                     </p>

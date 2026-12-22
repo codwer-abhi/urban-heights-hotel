@@ -2,15 +2,9 @@
 import PageIntro from "../common/PageIntro";
 import "./About.css";
 import img from "../../public/images/hotelfront.png"
-<<<<<<< HEAD
 import img1 from "../../public/web/exicutive.jpg"
 import img2 from "../../public/web/delux.jpg"
 import img3 from "../../public/web/reception.jpg"
-=======
-import img1 from "../../public/images/exicutive.JPG"
-import img2 from "../../public/images/delux.JPG"
-import img3 from "../../public/images/reception.JPG"
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
 const AboutPage = ({ navigate }) => {
     const highlights = [
         {
@@ -61,13 +55,8 @@ const AboutPage = ({ navigate }) => {
         <main className="about-page">
 
             {/* PAGE INTRO */}
-<<<<<<< HEAD
             <PageIntro backgroundImage={img}
                 eyebrow="ABOUT Urban Heights"
-=======
-            <PageIntro
-                eyebrow="ABOUT THE GRAND MERIDIAN"
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                 title="A Place Where Comfort Meets Elegance"
                 description="Discover a welcoming destination where thoughtful hospitality, beautiful spaces and memorable experiences come together."
             />
@@ -77,11 +66,7 @@ const AboutPage = ({ navigate }) => {
                 <div className="about-intro-image">
                     <img
                         src={img}
-<<<<<<< HEAD
                         alt="Urban Heights hotel"
-=======
-                        alt="The Grand Meridian hotel"
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                     />
                 </div>
 
@@ -95,11 +80,7 @@ const AboutPage = ({ navigate }) => {
                     </h2>
 
                     <p>
-<<<<<<< HEAD
                         At Urban Heights, we believe that a great hotel
-=======
-                        At The Grand Meridian, we believe that a great hotel
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                         experience is about much more than a comfortable room.
                         It is about the feeling of being welcomed, cared for
                         and appreciated.
@@ -159,11 +140,7 @@ const AboutPage = ({ navigate }) => {
 
                     <p>
                         Explore the experiences that make every visit
-<<<<<<< HEAD
-                        to Urban Heights special.
-=======
                         to The Grand Meridian special.
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                     </p>
                 </div>
 

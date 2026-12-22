@@ -1,8 +1,5 @@
-<<<<<<< HEAD
 import HotelLocation from './HotelLocation';
 import GuestExperiences from './GuestExperiences';
-=======
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
 
 import Hero from './Hero';
 import Intro from './Intro';
@@ -22,13 +19,10 @@ function HomePage({ navigate }) {
             <ExperienceStrip navigate={navigate} />
 
             <QuoteSection />
-<<<<<<< HEAD
 
             <HotelLocation />
 
             <GuestExperiences />
-=======
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
         </>
     );
 }

@@ -1,13 +1,8 @@
 import "./Story.css";
 import PageIntro from "../common/PageIntro";
-<<<<<<< HEAD
 import exterior from "../../public/images/hotelfront.png";
 import img from "../../public/web/story1.jpg"
 import img1 from "../../public/web/story2.jpg"
-=======
-import img from "../../public/images/story1.JPG"
-import img1 from "../../public/images/story2.JPG"
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
 const StoryPage = ({ navigate }) => {
     const values = [
         {
@@ -34,45 +29,26 @@ const StoryPage = ({ navigate }) => {
         <main className="story-page">
 
             {/* PAGE INTRO */}
-<<<<<<< HEAD
             <PageIntro backgroundImage={exterior} caption="A place to belong"
                 eyebrow="OUR STORY"
                 title={<>The Story Behind<br /><em>The Experience</em></>}
                 description="Every memorable destination begins with a vision. Discover the values and inspiration behind Urban Heights."
-=======
-            <PageIntro
-                eyebrow="OUR STORY"
-                title="The Story Behind The Experience"
-                description="Every memorable destination begins with a vision. Discover the values and inspiration behind The Grand Meridian."
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
             />
 
             {/* STORY INTRO */}
             <section className="story-intro-section">
 
-<<<<<<< HEAD
                 <div className="story-intro-content reveal">
-=======
-                <div className="story-intro-content">
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                     <span className="story-eyebrow">WHERE IT ALL BEGINS</span>
 
                     <h2>
                         A Vision Built Around
                         <br />
-<<<<<<< HEAD
                         <em>Hospitality</em>
                     </h2>
 
                     <p>
                         Urban Heights represents a simple belief:
-=======
-                        Hospitality
-                    </h2>
-
-                    <p>
-                        The Grand Meridian represents a simple belief:
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                         hospitality should always feel personal, welcoming
                         and meaningful.
                     </p>
@@ -90,20 +66,12 @@ const StoryPage = ({ navigate }) => {
                     </p>
                 </div>
 
-<<<<<<< HEAD
                 <div className="story-intro-image reveal">
                     <img
                         src={img}
                         alt="Seating alcove at Urban Heights"
                     />
                     <span className="photo-note">01 / A quiet welcome</span>
-=======
-                <div className="story-intro-image">
-                    <img
-                        src={img}
-                        alt="Elegant hotel architecture"
-                    />
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                 </div>
 
             </section>
@@ -119,21 +87,13 @@ const StoryPage = ({ navigate }) => {
 
                 <div className="story-quote-line"></div>
 
-<<<<<<< HEAD
                 <p>Urban Heights</p>
-=======
-                <p>THE GRAND MERIDIAN</p>
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
             </section>
 
             {/* OUR JOURNEY */}
             <section className="story-journey-section">
 
-<<<<<<< HEAD
                 <div className="story-section-heading reveal">
-=======
-                <div className="story-section-heading">
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                     <span className="story-eyebrow">THE JOURNEY</span>
 
                     <h2>Built on a Passion for Hospitality</h2>
@@ -145,26 +105,16 @@ const StoryPage = ({ navigate }) => {
                 </div>
 
                 <div className="story-journey-content">
-<<<<<<< HEAD
                     <div className="story-journey-image reveal">
-=======
-                    <div className="story-journey-image">
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                         <img
                             src={img1}
                             alt="Hotel architecture and design"
                             loading="lazy"
                         />
-<<<<<<< HEAD
                         <span className="photo-note">02 / Inside Urban Heights</span>
                     </div>
 
                     <div className="story-journey-text reveal">
-=======
-                    </div>
-
-                    <div className="story-journey-text">
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                         <span className="story-eyebrow">OUR CONTINUING JOURNEY</span>
 
                         <h3>Creating Experiences That Matter</h3>
@@ -176,11 +126,7 @@ const StoryPage = ({ navigate }) => {
                         </p>
 
                         <p>
-<<<<<<< HEAD
                             At Urban Heights, we continue to focus on
-=======
-                            At The Grand Meridian, we continue to focus on
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                             creating welcoming spaces, providing attentive
                             service and making every visit worth remembering.
                         </p>
@@ -192,11 +138,7 @@ const StoryPage = ({ navigate }) => {
             {/* MISSION AND VISION */}
             <section className="story-mission-section">
 
-<<<<<<< HEAD
                 <div className="story-mission-card reveal">
-=======
-                <div className="story-mission-card">
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                     <span className="story-eyebrow">OUR MISSION</span>
 
                     <h2>To Make Every Stay Meaningful</h2>
@@ -208,11 +150,7 @@ const StoryPage = ({ navigate }) => {
                     </p>
                 </div>
 
-<<<<<<< HEAD
                 <div className="story-mission-card reveal">
-=======
-                <div className="story-mission-card">
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                     <span className="story-eyebrow">OUR VISION</span>
 
                     <h2>Hospitality That Leaves a Lasting Impression</h2>
@@ -229,11 +167,7 @@ const StoryPage = ({ navigate }) => {
             {/* OUR VALUES */}
             <section className="story-values-section">
 
-<<<<<<< HEAD
                 <div className="story-section-heading reveal">
-=======
-                <div className="story-section-heading">
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                     <span className="story-eyebrow">WHAT WE STAND FOR</span>
 
                     <h2>Our Core Values</h2>
@@ -246,11 +180,7 @@ const StoryPage = ({ navigate }) => {
 
                 <div className="story-values-grid">
                     {values.map((item) => (
-<<<<<<< HEAD
                         <article className="story-value-card reveal" key={item.number}>
-=======
-                        <article className="story-value-card" key={item.number}>
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                             <span>{item.number}</span>
 
                             <h3>{item.title}</h3>
@@ -270,11 +200,7 @@ const StoryPage = ({ navigate }) => {
 
                 <p>
                     Experience the warmth, comfort and hospitality
-<<<<<<< HEAD
                     of Urban Heights.
-=======
-                    of The Grand Meridian.
->>>>>>> c93df29ea9e7a668be080690cde377753713c322
                 </p>
 
                 <button
