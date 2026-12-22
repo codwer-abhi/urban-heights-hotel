@@ -1,0 +1,420 @@
+
+/* ================================
+   ROOM CARD
+================================ */
+
+.room-card {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background: #f8f5ef;
+    border: 1px solid rgba(120, 91, 62, 0.14);
+    overflow: hidden;
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.room-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 40px rgba(48, 35, 25, 0.12);
+}
+
+/* ================================
+   ROOM VISUAL
+================================ */
+
+.room-visual {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 300px;
+    padding: 0;
+    border: none;
+    overflow: hidden;
+    cursor: pointer;
+
+    background-color: #c6b39d;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    transition: background-size 0.5s ease;
+}
+
+/* Image Overlay */
+
+.room-visual::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    background: linear-gradient(
+        180deg,
+        rgba(20, 16, 13, 0.10) 0%,
+        transparent 45%,
+        rgba(20, 16, 13, 0.38) 100%
+    );
+
+    transition: background 0.4s ease;
+}
+
+.room-visual:hover::before {
+    background: rgba(30, 22, 16, 0.20);
+}
+
+/* ================================
+   ROOM SCENES
+   Add images according to room.scene
+================================ */
+
+/* Example room.scene = standard */
+
+.room-visual.standard {
+    background-image: url("/images/standard-room.jpg");
+}
+
+.room-visual.deluxe {
+    background-image: url("/images/deluxe-room.jpg");
+}
+
+.room-visual.suite {
+    background-image: url("/images/premium-suite.jpg");
+}
+
+.room-visual.premium {
+    background-image: url("/images/premium-room.jpg");
+}
+
+/* ================================
+   VISUAL TAG
+================================ */
+
+.visual-tag {
+    position: absolute;
+    top: 22px;
+    left: 22px;
+    z-index: 2;
+
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #fff;
+    font-size: 11px;
+    letter-spacing: 1px;
+
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    background: rgba(35, 27, 21, 0.25);
+    backdrop-filter: blur(5px);
+}
+
+/* ================================
+   VISUAL ARROW
+================================ */
+
+.visual-arrow {
+    position: absolute;
+    right: 22px;
+    bottom: 22px;
+    z-index: 2;
+
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 50%;
+
+    background: rgba(35, 27, 21, 0.25);
+    backdrop-filter: blur(5px);
+
+    transition: all 0.35s ease;
+}
+
+.room-visual:hover .visual-arrow {
+    color: #34251c;
+    background: #d4b17a;
+    border-color: #d4b17a;
+    transform: translateX(4px);
+}
+
+/* ================================
+   ROOM CARD BODY
+================================ */
+
+.room-card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 27px 28px 25px;
+    flex: 1;
+}
+
+/* Eyebrow */
+
+.room-card-body .eyebrow {
+    margin: 0 0 12px;
+
+    color: #a17a4d;
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Room Name */
+
+.room-card-body h3 {
+    margin: 0 0 13px;
+
+    color: #392b21;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 34px;
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+/* Room Description */
+
+.room-card-body > p:not(.eyebrow) {
+    margin: 0;
+
+    color: #82766a;
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.9;
+}
+
+/* ================================
+   CARD BOTTOM
+================================ */
+
+.card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    margin-top: 25px;
+    padding-top: 19px;
+
+    border-top: 1px solid rgba(120, 91, 62, 0.17);
+}
+
+/* Price */
+
+.card-bottom > span {
+    color: #8b7b6c;
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.card-bottom > span strong {
+    color: #493527;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* View Details */
+
+.card-bottom button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 8px 0;
+
+    color: #755338;
+    background: transparent;
+    border: none;
+
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+
+    cursor: pointer;
+    white-space: nowrap;
+
+    transition: color 0.3s ease;
+}
+
+.card-bottom button svg {
+    transition: transform 0.3s ease;
+}
+
+.card-bottom button:hover {
+    color: #b28a56;
+}
+
+.card-bottom button:hover svg {
+    transform: translateX(5px);
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+/* Tablets */
+
+@media (max-width: 1024px) {
+
+    .room-visual {
+        height: 260px;
+    }
+
+    .room-card-body {
+        padding: 24px 22px;
+    }
+
+    .room-card-body h3 {
+        font-size: 30px;
+    }
+
+    .card-bottom {
+        gap: 10px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .room-card {
+        max-width: 100%;
+    }
+
+    .room-card:hover {
+        transform: translateY(-3px);
+    }
+
+    .room-visual {
+        height: 245px;
+    }
+
+    .visual-tag {
+        top: 16px;
+        left: 16px;
+    }
+
+    .visual-arrow {
+        right: 16px;
+        bottom: 16px;
+        width: 40px;
+        height: 40px;
+    }
+
+    .room-card-body {
+        padding: 23px 20px;
+    }
+
+    .room-card-body h3 {
+        font-size: 30px;
+    }
+
+    .room-card-body > p:not(.eyebrow) {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .card-bottom {
+        margin-top: 20px;
+        padding-top: 16px;
+    }
+
+    .card-bottom > span {
+        font-size: 10px;
+    }
+
+    .card-bottom > span strong {
+        font-size: 20px;
+    }
+
+    .card-bottom button {
+        font-size: 10px;
+        gap: 5px;
+    }
+}
+
+/* Small Mobile */
+
+@media (max-width: 380px) {
+
+    .room-visual {
+        height: 215px;
+    }
+
+    .room-card-body {
+        padding: 20px 16px;
+    }
+
+    .room-card-body h3 {
+        font-size: 27px;
+    }
+
+    .card-bottom {
+        flex-wrap: wrap;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .room-card,
+    .room-visual,
+    .visual-arrow,
+    .card-bottom button,
+    .card-bottom button svg {
+        transition: none;
+    }
+}
+/* Center Room Cards */
+
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    justify-content: center;
+    gap: 28px;
+
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Center Individual Cards */
+
+.room-card {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .room-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .room-grid {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 430px;
+        gap: 24px;
+    }
+}

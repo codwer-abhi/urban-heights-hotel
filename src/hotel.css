@@ -1,0 +1,240 @@
+.site-header {
+    position: fixed;
+    z-index: 40;
+    background: transparent;
+    backdrop-filter: none;
+    border-color: #ffffff38;
+    transition: background .35s;
+}
+.site-header.solid, .main-nav.is-open, .site-footer { background: #1e1b17 }
+.wordmark {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    color: #e6c183;
+    white-space: nowrap;
+    font: 500 21px/1 var(--serif);
+    letter-spacing: .045em;
+}
+.wordmark span { color: white }
+.wordmark small {
+    display: block;
+    text-align: center;
+    font: 600 9px var(--sans);
+    letter-spacing: .55em;
+    margin-top: 6px;
+}
+.main-nav { margin: auto; gap: clamp(15px,2.3vw,42px) }
+.main-nav button { color: white; font-size: 10px }
+.main-nav .active { text-decoration: underline; text-underline-offset: 9px }
+.header-book, .arrival .button, .button.button--red {
+    background: #e7c58d;
+    color: #261d12;
+    border: none;
+    border-radius: 1px;
+    box-shadow: none;
+    padding: 17px 25px;
+}
+.site-header .header-book { background: transparent; color: white; border: 1px solid #e7c58d; padding: 14px 19px }
+.site-header .header-book:hover, .button.button:hover { background: #f4dbac; color: #231b10; box-shadow: none }
+.section-pad { padding: clamp(68px,8vw,140px) 8vw }
+#arrival { scroll-margin-top: 80px }
+.section-kicker, .experience-copy .text-link, .amenity svg { color: #825e32 }
+.section-kicker i { background: #b79c76 }
+.app-shell h2, .app-shell main h1:not(.arrival h1) { letter-spacing: -.032em; line-height: 1.05 }
+.intro-grid { align-items: center; gap: 5vw }
+.room-grid, .rooms-page-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 3vw }
+.room-card { box-shadow: 0 12px 40px #130e0826 }
+.room-visual { height: auto; aspect-ratio: 1.55 }
+.room-visual::before, .room-detail-hero::before, .page-intro::after { display: none }
+.room-card-body { padding: clamp(20px,2.4vw,42px) }
+.room-card h3 { font-size: clamp(32px,3vw,46px); color: white }
+.room-card-body > p:not(.eyebrow), .room-card-body .eyebrow, .card-bottom, .footer-brand p, .footer-bottom, .footer-links a, .quote-line { color: #d1c9bd }
+.card-bottom { flex-wrap: wrap; font-size: 13px }
+.card-bottom strong { font: 500 23px var(--serif) }
+.experience-image { width: 100%; height: 100%; object-fit: cover; transition: transform .8s }
+.experience-visual:hover img { transform: scale(1.04) }
+.experience-visual { height: auto; aspect-ratio: 1.14; box-shadow: -14px 14px #e4d9c6 }
+.quote-section { background: #312c24 }
+.page-intro, .room-detail-hero {
+    background-position: center;
+    background-size: cover;
+    min-height: 72svh;
+    padding: 155px 8vw 85px;
+}
+.page-intro h1, .room-detail-overlay h1 { color: white; font-size: clamp(42px,6.6vw,94px) }
+.page-intro-content > p:last-child, .room-hero-caption { color: #fff; margin-top: 22px }
+.page-intro-index { color: white }
+.room-highlights, .room-amenities, .room-pricing-section, .room-gallery, .room-additional-info {
+    background: #f6f1e8;
+    color: #43372a;
+}
+.room-gallery, .room-amenities { background: #fffdf8 }
+:is(.room-highlights,.room-gallery,.room-amenities,.room-additional-info,.room-pricing-section) .eyebrow { color: #825e32 }
+.room-note { background: #27231d }
+.room-note-inner > p + button { margin-top: 30px }
+.room-pricing-card, .detail-panel { background: white; box-shadow: 0 14px 46px #3226190c }
+.booking-page.section-pad { display: block; padding-top: 145px }
+.booking-form { margin-inline: auto; box-shadow: 0 16px 60px #43321810 }
+.booking-form .submit-button { background: #392d22; color: white }
+.booking-form .submit-button:disabled { cursor: progress; opacity: .65 }
+.footer-links .eyebrow { color: #e7c58d }
+.footer-links a { text-transform: none; overflow-wrap: anywhere }
+.footer-links svg { flex-shrink: 0 }
+.footer-top, .footer-links { gap: 4vw }
+@media (max-width: 1050px) {
+    .room-pricing-section { grid-template-columns: 1fr }
+    .footer-top { grid-template-columns: 1fr 1fr }
+    .footer-links { grid-column: 1/-1 }
+    .footer-book { grid-area: 1/2; justify-self: end }
+}
+@media (max-width: 900px) {
+    .site-header .header-book { display: flex; margin-left: auto; margin-right: 14px }
+    .main-nav { gap: 0 }
+    .main-nav button { font-size: 12px }
+    .room-grid, .rooms-page-grid { grid-template-columns: 1fr; gap: 32px }
+    .section-pad { padding-inline: 6vw }
+}
+@media (max-width: 600px) {
+    .site-header { padding-inline: 4vw }
+    .wordmark { font-size: 15px; gap: 6px }
+    .wordmark svg { width: 29px }
+    .wordmark small { font-size: 8px }
+    .site-header .header-book { font-size: 9px; padding: 12px 9px; margin-right: 7px }
+    .header-book svg { display: none }
+    .footer-top, .footer-links { grid-template-columns: 1fr; gap: 36px }
+    .footer-book { grid-area: auto; justify-self: start }
+    .room-pricing-card, .booking-form, .detail-panel { padding: 22px 16px }
+    .guest-selector, .calculated-price, .room-gallery-heading { flex-wrap: wrap; gap: 12px }
+    .booking-heading h1 { font-size: 44px }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::after, *::before { animation: none !important; transition: none !important; scroll-behavior: auto !important }
+}
+.dining-enquiry {
+    display: grid;
+    justify-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 60px 6vw;
+    background: #302a22;
+    color: var(--paper);
+}
+.dining-enquiry h2 { font: 500 clamp(36px,4vw,64px) var(--serif) }
+.dining-enquiry a { color: #efd09a; text-decoration: underline; text-underline-offset: 5px }
+.dining-page .dining-hours { display: block; color: var(--ink) }
+.dining-page .dining-hours h2 { margin-bottom: 30px }
+
+/* Editorial labels and section entrances */
+@keyframes drift {
+    from { translate: 0 3px }
+    to { translate: 0 -4px }
+}
+@keyframes letter-in {
+    from { opacity: 0; translate: 0 12px }
+}
+.page-intro-index, .photo-note, .scene-label {
+    animation: drift 4.5s ease-in-out infinite alternate;
+}
+.is-visible :is(.eyebrow,.story-eyebrow,.about-eyebrow), .booking-heading .eyebrow {
+    animation: letter-in .85s ease-out both;
+}
+.page-intro-index {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    right: 8vw;
+    font-size: 10px;
+    letter-spacing: .24em;
+}
+.page-intro-index::before { content: ''; width: 46px; height: 1px; background: #eac994 }
+.page-intro-content .eyebrow { color: #ffe1af; font-size: 11px; letter-spacing: .27em }
+.page-intro h1 em { color: #ffe4b7 }
+.page-intro::before { background: linear-gradient(90deg,#130c0866, transparent 90%) }
+.photo-note {
+    position: absolute;
+    z-index: 2;
+    bottom: 24px;
+    left: 22px;
+    font: 600 10px var(--sans);
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: .2em;
+    text-shadow: 0 2px 10px #231a0d;
+}
+
+/* Story chapters */
+.story-page .page-intro { min-height: 86svh }
+.story-page .page-intro-content { max-width: 890px }
+.story-page .page-intro-content > p:last-child { color: #fffaf0 }
+.story-intro-image, .story-journey-image { position: relative; box-shadow: 16px 16px #e8decf }
+.story-intro-image::after, .story-journey-image::after {
+    content: '';
+    position: absolute;
+    inset: 65% 0 0;
+    background: linear-gradient(transparent,#1d150d99);
+}
+.story-page :is(.story-intro-content,.story-journey-text,.story-section-heading,.story-value-card) p { color: #645849 }
+.story-page .story-eyebrow { letter-spacing: .22em }
+.story-page .story-quote-section {
+    background: linear-gradient(#21150dc9,#21150dc9), url('./public/web/bedroom.jpg') center 45% / cover;
+    padding-block: clamp(80px,12vw,185px);
+}
+.story-page .story-quote-section h2 { color: ivory; font-style: italic; text-wrap: balance }
+.story-page .story-quote-section :is(.story-eyebrow,p) { color: #efd09a }
+.story-page .story-value-card { border-top: 2px solid #bc9b67; text-align: left }
+.story-page .story-value-card > span { font: italic 500 42px var(--serif); color: #876737 }
+.story-page .story-cta-section { background: #29241d }
+.story-page .story-cta-section h2 { color: #fffaf0 }
+.story-page .story-cta-section :is(p,.story-eyebrow) { color: #e6cfac }
+@supports (animation-timeline: view()) {
+    @keyframes chapter-pan {
+        from { transform: scale(1.14) translateY(-5%) }
+        to { transform: scale(1.14) translateY(5%) }
+    }
+    .story-page :is(.story-intro-image,.story-journey-image) img {
+        animation: chapter-pan linear both;
+        animation-timeline: view();
+    }
+}
+
+/* Room collection */
+.room-facts, .room-facts span { display: flex; align-items: center; gap: 9px }
+.room-facts { flex-wrap: wrap; gap: 14px; font-size: 12px; margin-top: 18px }
+.room-facts svg { color: #c19a61 }
+.room-card-body > .button { margin-top: 24px }
+.room-card .room-image { transition: transform 1s cubic-bezier(.2,.7,.3,1) }
+.room-card:is(:hover,:focus-within) .room-image { transform: scale(1.045) }
+.rooms-page-grid { grid-template-columns: 1fr; background: #efe9df; gap: 5vw }
+.rooms-page-grid .room-card {
+    display: grid;
+    grid-template-columns: 1.22fr 1fr;
+    background: #fffdf9;
+    color: #392f25;
+    border: 0;
+    box-shadow: 0 15px 42px #44341a0d;
+}
+.rooms-page-grid .room-card-body { align-self: center; padding: clamp(26px,4vw,80px) }
+.rooms-page-grid .room-visual { height: 100%; aspect-ratio: auto; min-height: 430px }
+.rooms-page-grid .room-image { position: absolute; inset: 0 }
+.rooms-page-grid .room-card-body h3 { color: #33271c; font-size: clamp(36px,3.8vw,68px); line-height: 1.12; margin: 16px 0 }
+.rooms-page-grid .room-card-body > p:not(.eyebrow) { color: #695e54; font-size: 15px; min-height: auto }
+.rooms-page-grid .room-card-body .eyebrow, .rooms-page-grid .card-bottom button { color: #805c2a }
+.rooms-page-grid .card-bottom { border-color: #e3d6c6; color: #594d3e }
+.rooms-page-grid .card-bottom strong { color: #31251a; font-size: 30px }
+.rooms-page-grid .card-bottom button:hover { text-decoration: underline }
+@media (min-width: 961px) {
+    .rooms-page-grid .room-card:nth-child(even) { grid-template-columns: 1fr 1.22fr }
+    .rooms-page-grid .room-card:nth-child(even) .room-visual { order: 2 }
+}
+@media (max-width: 960px) {
+    .rooms-page-grid .room-card { grid-template-columns: 1fr }
+    .rooms-page-grid .room-visual { min-height: 0; aspect-ratio: 1.45; height: auto }
+    .story-intro-image, .story-journey-image { box-shadow: 7px 7px #e8decf }
+}
+@media (max-width: 480px) {
+    .site-header .wordmark { font-size: clamp(11px,3.5vw,15px); flex-shrink: 0 }
+    .site-header .wordmark svg { width: 24px }
+    .site-header .header-book { white-space: nowrap; font-size: 8px; padding: 13px 8px }
+    .site-header .menu-toggle { flex-shrink: 0; padding: 7px }
+}

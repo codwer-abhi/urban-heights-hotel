@@ -1,0 +1,112 @@
+.hotel-location.section-pad {
+    background:
+        url('./arches.svg') left bottom / auto 92% no-repeat,
+        radial-gradient(ellipse at 65% 5%, #fffcf6, transparent 72%),
+        linear-gradient(110deg, #ecdabe, #faf3e7 52%, #ead7b9);
+    color: #33291f;
+    padding-block: clamp(38px,4vw,68px);
+}
+.hotel-location > header {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 3vw;
+    max-width: 1400px;
+    margin: 0 auto 26px;
+}
+.hotel-location .eyebrow { color: #805d32; letter-spacing: .2em; font-weight: 600; margin-bottom: 10px }
+.hotel-location .eyebrow::after { content: ''; height: 1px; width: 44px; background: #bda17c }
+.hotel-location h2 { font: 500 clamp(34px,3.65vw,62px)/1.08 var(--serif); text-wrap: balance }
+.hotel-location h2 em { color: #896636 }
+.hotel-location > header > p {
+    max-width: 375px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #61574e;
+}
+.location-panel, .location-dialog {
+    border-radius: 14px;
+    background: #fffdf9;
+    color: #302820;
+    box-shadow: 0 12px 38px #49372315;
+}
+.location-panel {
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: minmax(0,1.55fr) minmax(325px,1fr);
+    max-width: 1400px;
+    margin: auto;
+}
+.location-preview { position: relative; background: #e8e2d6; min-height: 320px }
+.hotel-location iframe { width: 100%; height: 100%; display: block; border: 0 }
+.location-preview iframe { position: absolute; inset: 0 }
+.location-preview button, .location-links a, .hotel-location .eyebrow, .location-dialog header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.location-preview button, .location-links a {
+    justify-content: center;
+    min-height: 46px;
+    padding: 12px 18px;
+    font: 700 12px/1.4 var(--sans);
+    letter-spacing: .045em;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background .25s, color .25s;
+}
+.location-preview button {
+    position: absolute;
+    bottom: 46px;
+    left: 16px;
+    background: #fffaf2;
+    box-shadow: 0 4px 18px #1f150e33;
+}
+.location-card { align-self: center; padding: clamp(22px,2.4vw,40px) }
+.location-identity { display: flex; align-items: center; gap: 16px }
+.location-identity img {
+    width: clamp(68px,6.5vw,94px);
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50% 50% 6px 6px;
+    flex: none;
+}
+.hotel-location h3 { font: 500 clamp(28px,2.4vw,40px)/1.05 var(--serif); letter-spacing: -.025em }
+.location-info address { font-style: normal; margin-top: 18px; border-top: 1px solid #e2d6c8; padding-top: 16px; line-height: 1.7; color: #594d43 }
+.location-links { display: flex; gap: 10px; flex-wrap: wrap }
+.location-info .location-links { margin-top: 20px }
+.location-info .location-links a { flex: 1 0 auto; padding-inline: 10px; font-size: 11px }
+.location-links a { border: 1px solid #b4976b }
+.location-links a:first-child { background: #362b21; color: white; border-color: #362b21 }
+.location-links a:hover, .location-preview button:hover { background: #eac991; color: #241e18 }
+body:has(.location-dialog[open]) { overflow: hidden }
+.location-dialog {
+    width: min(1160px,94vw);
+    max-width: 94vw;
+    max-height: 94dvh;
+    margin: auto;
+    padding: 0;
+    border: 0;
+    overscroll-behavior: contain;
+}
+.location-dialog::backdrop { background: #17130ed9 }
+.location-dialog header { justify-content: space-between; padding: 12px 20px }
+.location-dialog h3 { font-size: clamp(23px,3vw,36px) }
+.location-dialog header button { display: grid; place-items: center; width: 44px; height: 44px; flex-shrink: 0 }
+.location-dialog iframe { height: clamp(220px,calc(92dvh - 212px),780px) }
+.location-dialog .location-links { padding: 16px; justify-content: center }
+@media (max-width: 900px) {
+    .hotel-location > header { display: grid; gap: 10px; margin-bottom: 20px }
+    .hotel-location > header > p { max-width: 580px }
+}
+@media (max-width: 740px) {
+    .location-panel { grid-template-columns: minmax(0,1fr) }
+    .location-preview { min-height: 265px }
+    .location-card { padding: 20px }
+    .location-info address { font-size: 14px; margin-top: 14px; padding-top: 12px }
+    .location-identity img { width: 60px }
+}
+@media (max-width: 540px) {
+    .location-dialog .location-links { flex-direction: column }
+    .location-links a { padding-inline: 10px }
+}
